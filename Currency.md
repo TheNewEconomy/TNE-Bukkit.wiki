@@ -32,5 +32,5 @@ the configuration node "Core.Currency.Info.Advanced" to "true", otherwise simply
 
 ### Systems
 
-- [Basic Single Currency System](Basic%20Currency.md)
-- [Advanced Tiered Currency System](Advanced%20Currency.md)
+- [Basic Single Currency System](Basic%20Currency)
+- [Advanced Tiered Currency System](Advanced%20Currency)
