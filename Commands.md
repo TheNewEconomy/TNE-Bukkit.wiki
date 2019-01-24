@@ -19,6 +19,8 @@ Commands provided in the core TNE Jar(tne.jar).
 | tne build | tne.admin.build | Displays the version of TNE currently running. |
 | tne caveats | tne.admin.caveats | Displays all known caveats for this version of TNE. |
 | tne create \<player\> [balance] | tne.admin.create | Creates a new economy account. Player ~ The account owner. Balance ~ The starting balance of the account. |
+| tne debug  | tne.admin.debug | Toggles console debug mode. |
+| tne delete \<playe\r> | tne.admin.delete | Deletes a player account. Player ~ The account owner. |
 | tne delete \<player\> | tne.admin.delete | Deletes a player account. Player ~ The account owner. |
 | tne extract | tne.admin.extract | Extracts all player balances with their username attached for database related debugging. |
 | tne id \<player\> | tne.admin.id | Retrieves a player's TNE UUID. Player ~ The player you wish to discover the UUID of. |
