@@ -18,9 +18,8 @@ Installing TNE is very simple, all you do is drag the contents of the zip you do
 ### Now What?
 From here, you have an incredible amount of control over your server's new economy. With TNE you're able to control almost 
 every detail for each feature. Make sure to check out these pages to properly interact with your new economy:
-* [Commands](Commands)
 * [Placeholders](Placeholders)
-* [Permissions](Permissions)
+* [Permissions & Commands](Permissions-&-Commands)
 * [Currency System](Currency)
 * [Module System](Modules)
 * [Language System](Soon)
