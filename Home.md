@@ -24,6 +24,9 @@ every detail for each feature. Make sure to check out these pages to properly in
 * [Module System](Modules)
 * [Language System](Soon)
 
+Interested in helping TNE provide more default translations? Check out our Translation Guide for how to properly translate messages.yml.
+* [Translation Guide](Translation-Guide)
+
 If you're a developer these pages may interest you too:
 * [Events](Soon)
 * [API](Soon)
