@@ -1,21 +1,18 @@
-# About
-TNE uses permission nodes to determine what users may perform certain tasks, and commands.
+TNE uses standard permission nodes to determine whether users may perform certain tasks and run commands.
 
-# Permissions
-All permission nodes TNE uses that are not listed in the commands documentation
+# Core
+Commands and permissions provided by the core TNE plugin.
 
-## Core Permissions
-Permission nodes used by the core TNE Jar(tne.jar).
+## Permissions
 
+### General
 | Node                | Description                                                                           | Default       |
 |---------------------|---------------------------------------------------------------------------------------|---------------|
 | tne.* | Grants full acess to all functionality. `tne.bypass.world` is not included. | |
 | tne.bypass.world | Used to bypass any world changing costs that may be configured. | nobody |
-| tne.general.mob | Permission node for giving player access to mob rewards. | everyone |
+| tne.general.mob | Allows receiving rewards for killing mobs. | everyone |
 
 ### TNE Action Menu
-Permissions for TNE Action Menu icons.
-
 | Node                | Description                                                                           | Default       |
 |---------------------|---------------------------------------------------------------------------------------|---------------|
 | tne.menu.* | Grants full access to all TNE Action Menu icons. | |
@@ -25,17 +22,12 @@ Permissions for TNE Action Menu icons.
 | tne.menu.set | Provides users to the TNE Action Menu Set Icon, which lets them set player balances. | ops |
 | tne.menu.take | Provides users to the TNE Action Menu Take Icon, which lets them take money from player balances, and make it vanish into thin air. | ops |
 
-# Commands
-All commands provided within The New Economy.
-
-## Core Commands
-Commands provided in the core TNE Jar(tne.jar).
+## Commands
 
 ### /tne
 **About:** All commands that are designated as being for administrative purposes.  
 **Base node:** tne.admin (default: ops)  
 **Wildcard node:** tne.admin.*
-
 
 | Command                                                                       | Permission          | Description                                                                           | Default       |
 |-------------------------------------------------------------------------------|---------------------|---------------------------------------------------------------------------------------|---------------|
@@ -67,7 +59,6 @@ Commands provided in the core TNE Jar(tne.jar).
 **Base node:** tne.config (default: ops)  
 **Wildcard node:** tne.config.*
 
-
 | Command                                                                       | Permission          | Description                                                                           | Default       |
 |-------------------------------------------------------------------------------|---------------------|---------------------------------------------------------------------------------------|---------------|
 | tnec get \<node\> [configuration] | tne.config.get | Returns the value of a configuration. Node ~ The configuration node to use. Configuration ~ The configuration identifier to retrieve the value from. This may be retrieved automatically. | ops |
@@ -82,7 +73,6 @@ Commands provided in the core TNE Jar(tne.jar).
 **Base node:** tne.currency (default: ops)  
 **Wildcard node:** tne.currency.*
 
-
 | Command                                                                       | Permission          | Description                                                                           | Default       |
 |-------------------------------------------------------------------------------|---------------------|---------------------------------------------------------------------------------------|---------------|
 | currency rename \<currency\> \<new name\> | tne.currency.rename | Renames a currency to a different name. | ops |
@@ -94,7 +84,6 @@ Commands provided in the core TNE Jar(tne.jar).
 **Shortcuts:** lang  
 **Base node:** tne.language (default: everyone)  
 **Wildcard node:** tne.language.*
-
 
 | Command                                                                       | Permission          | Description                                                                           | Default       |
 |-------------------------------------------------------------------------------|---------------------|---------------------------------------------------------------------------------------|---------------|
@@ -109,7 +98,6 @@ Commands provided in the core TNE Jar(tne.jar).
 **Base node:** tne.module (default: ops)  
 **Wildcard node:** tne.module.*
 
-
 | Command                                                                       | Permission          | Description                                                                           | Default       |
 |-------------------------------------------------------------------------------|---------------------|---------------------------------------------------------------------------------------|---------------|
 | tnem info \<module\> | tne.module.info | Displays some information about a module. Module ~ The module to look up. | ops |
@@ -123,7 +111,6 @@ Commands provided in the core TNE Jar(tne.jar).
 **Shortcuts:** /money balance(/bal, /balance), /money pay(/pay), /money top(/baltop)  
 **Base node:** tne.money (default: everyone)  
 **Wildcard node:** tne.money.*
-
 
 | Command                                                                       | Permission          | Description                                                                           | Default       |
 |-------------------------------------------------------------------------------|---------------------|---------------------------------------------------------------------------------------|---------------|
