@@ -59,9 +59,12 @@
 
 ## Account Creation Request
  Used to create an account, with an optional default balance parameter.
-### URL
 
+### URL
 /account/create
+
+## Request Type
+POST
 
 ### Sent Object
   This is the object sent to the API URL in order to receive a response.
@@ -82,4 +85,85 @@
 > {  
 > "Status": "SUCCESS if created, otherwise FAILED.",  
 > "AccountID": "The String form of the UUID for the TNE Account, if created."  
+> }
+
+## Account Exists Request
+ Used to check whether an account exists or not.
+### URL
+/account/exists
+
+## Request Type
+GET
+
+### Sent Object
+  This is the object sent to the API URL in order to receive a response.
+> {  
+> "Controller": "The UUID, in string format, that corresponds to the account used in SessionCreationRequest.",  
+> "SessionID": "The UUID, in string format, obtained from the SessionCreationRequest.",  
+> "Identifier": "The identifier for the account. This could be a username, UUID, etc",   
+> }
+
+### Returned Object
+  This is the object returned if Response Status is SUCCESS.
+> {  
+> "Status": "SUCCESS if exists, otherwise FAILED.",  
+> "AccountID": "The String form of the UUID for the TNE Account, if it exists."  
+> }
+
+## Account Delete Request
+ Used to delete an account.
+### URL
+/account/delete
+
+## Request Type
+DELETE
+
+### Sent Object
+  This is the object sent to the API URL in order to receive a response.
+> {  
+> "Controller": "The UUID, in string format, that corresponds to the account used in SessionCreationRequest.",  
+> "SessionID": "The UUID, in string format, obtained from the SessionCreationRequest.",  
+> "Identifier": "The identifier for the account. This could be a username, UUID, etc",   
+> }
+
+### Returned Object
+  This is the object returned if Response Status is SUCCESS.
+> {  
+> "Status": "SUCCESS if deleted, otherwise FAILED.",  
+> "Message": "The failed message if Status is FAILED."  
+> }
+
+## Account Get Request
+ Used to get an account object, which contains various information about an economy account.
+
+### URL
+/account/get
+
+## Request Type
+GET
+
+### Sent Object
+  This is the object sent to the API URL in order to receive a response.
+> {  
+> "Controller": "The UUID, in string format, that corresponds to the account used in SessionCreationRequest.",  
+> "SessionID": "The UUID, in string format, obtained from the SessionCreationRequest.",  
+> "Identifier": "The identifier for the account. This could be a username, UUID, etc",   
+> }
+
+### Returned Object
+  This is the object sent to the API URL in order to receive a response.
+> {  
+> "Status": "SUCCESS if the account exists, otherwise FAILED."  
+> "Identifier": "The UUID for the account.",  
+> "Display": "The username for the account.",  
+> "Player": "True if the account belongs to a player, otherwise false.",  
+> "Language": "The language set for this account.",  
+> "Joined": "The long representation of the date this account was created.",  
+> "LastOnline": "The long representation of the date the owner of this account, if player is true, was last online.",  
+> //List of the account's holdings.  
+> "Holdings": {  
+>   "World": "The world name to use for this holdings value, empty string for default.",  
+>   "Currency": "The currency name to use for this holdings value, empty string for default.",  
+>   "Amount": "The amount to use for this holdings value."  
+> }  
 > }
