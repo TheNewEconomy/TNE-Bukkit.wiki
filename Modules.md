@@ -39,6 +39,7 @@ Description - some basic information about the module
 | Auctions              | 0.1              | TBA         | creatorfromhell   | Adds an auction system for players to auction off their unwanted items                  |
 | Banks                 | 0.1              | TBA         | creatorfromhell   | Adds a banking system for players to store away their funds with ease-of-mind           |
 | Credits               | 0.1              | TBA         | creatorfromhell   | Adds a credits system for charging players for command, and inventory access            |
+| Discord | 0.1              | 0.1.1.8f | creatorfromhell   | Discord functionality using the DiscordSRV plugin for things such as custom discord commands, and the ability to log transactions to discord.           |
 | Loans                 | 0.1              | TBA         | creatorfromhell   | Adds the ability for players to give loans, or take loans from the server account       |
 | Lotteries             | 0.1              | TBA         | creatorfromhell   | Adds a lottery system for world, or server-wide lottery support                         |
 | Market                | 0.1              | TBA        | creatorfromhell   | Adds a global market system for players to sell & buy items from other players          |
