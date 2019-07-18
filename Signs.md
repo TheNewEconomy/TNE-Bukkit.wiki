@@ -39,7 +39,7 @@ boxes full of enchanted items, written books, and potions.
 and the in-game UIs.
 
 For an admin sign the format is:
-[item]
+[item]    
 admin
  
 ### Basic Information
