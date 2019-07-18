@@ -38,8 +38,8 @@ boxes full of enchanted items, written books, and potions.
  To create an item sign, you simply type [item] on the top line of a sign, and follow the instructions shown in the chat, 
 and the in-game UIs.
 
-For an admin sign the format is:
-[item]    
+For an admin sign the format is:    
+[item]      
 admin
  
 ### Basic Information
