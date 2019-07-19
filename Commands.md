@@ -121,6 +121,7 @@ Commands provided in the core TNE Jar(tne.jar).
 
 ## Discord Commands
 Commands provided in the Discord Module.
+
 | Command                                                                       | Description                                                                           |
 |-------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
 | !eco balance [world] [currency] | Displays your current holdings. |
