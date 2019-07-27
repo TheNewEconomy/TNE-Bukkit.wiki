@@ -7,7 +7,7 @@ sections of this document, you'll learn what permission nodes are required to us
 how to use them.
 
 ## Types
-There are currently 6 sign types in the Signs Module. 
+There are currently 1 sign types in the Signs Module. 
 
 These types are: 
 - Item
