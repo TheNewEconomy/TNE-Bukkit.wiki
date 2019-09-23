@@ -44,7 +44,6 @@ Commands and permissions provided by the core TNE plugin.
 | tne menu \<player\> | tne.admin.menu | Opens a GUI for performing basic transactions on the specified player. Player ~ The name/uuid of the player you wish to perform transactions with in the GUI. | ops |
 | tne purge | tne.admin.purge | Deletes all player accounts that have the default balance | ops |
 | tne recreate | tne.admin.recreate | Attempts to recreate database tables. WARNING: This will delete all data in the database. | ops |
-| tne reload <configuration> | tne.admin.reload | Saves modifications made via command, and reloads a configuration file. Configuration ~ The identifier of the configuration to reload. Default is all. | ops |
 | tne report \<report\> | tne.admin.report | File a bug report. Report ~ The link to the pastebin with the bug report, use the following format: https://github.com/TheNewEconomy/TNE-Bukkit/blob/master/Report%20Format.md. | ops |
 | tne reset | tne.admin.reset | Deletes all economy-related data from the database. | ops |
 | tne restore | tne.admin.restore | Restores all balances that are located in extracted.yml after performing the extract command. | ops |
