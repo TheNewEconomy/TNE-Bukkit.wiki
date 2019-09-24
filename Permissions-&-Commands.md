@@ -135,3 +135,16 @@ Commands and permissions provided by the core TNE plugin.
 | transaction history [player:name] [page:#] [world:name/all] | tne.transaction.history / tne.transaction.history.other | See a detailed break down of your transaction history. Page ~ The page number you wish to view. World ~ The world name you wish to filter, or all for every world. Defaults to current world. | everyone |
 | transaction info \<uuid\> | tne.transaction.info | Displays information about a transaction. UUID ~ The id of the transaction. | everyone |
 | transaction void \<uuid\> | tne.transaction.void | Undoes a previously completed transaction. UUID ~ The id of the transaction. | ops |
+
+
+## Discord Commands
+Commands provided in the Discord Module.
+
+| Command                                                                       | Description                                                                           |
+|-------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|
+| !eco balance [world] [currency] | Displays your current holdings. |
+| !eco balanceother \<discord id\> | Checks another user's balance. |
+| !eco give \<discord id\> \<amount\> [world] [currency] | Adds money into your economy, and gives it to a player. |
+| !eco pay \<discord id\> \<amount\> [world] [currency] |Use some of your holdings to pay another player. |
+| !eco set \<discord id\> \<amount\> [world] [currency] | Set the holdings of a player. |
+| !eco take \<discord id\> \<amount\> [world] [currency] | Removes money from your economy, specifically from a player's balance. |
