@@ -436,11 +436,143 @@ In order to create additional currencies, you'll want to create a new YAML file 
  In this portion, we'll cover the contents of one.yml, which contains the configurations of a currency tier, or denomination. The tier configuration files are located in plugins/TheNewEconomy/currencies/<currency identifier>/.
 
 ### Configurations Deep Dive
- This configuration deep dive is broken down into the parts of the configuration file(Info, Options). We'll cover each configuration node, and what the purpose of it is. You'll notice some configurations will have "Note: Optional" under their description, this notates that the specific configuration is not required and doesn't have to be in the tier YAML file.
+ This configuration deep dive is broken down into the parts of the configuration file(Info, Options). We'll cover each configuration node, and what the purpose of it is. You'll notice some configurations will have "Note: Optional" under their description, this notates that the specific configuration is not required and doesn't have to be in the tier YAML file. Another thing to note is that you may see "Note: Item Only" under some configuration descriptions. This means that the configuration is only used if your currency's type is set to "item" and not "virtual" or "experience."
 
 #### Info
+This section of the configuration file contains options that are used to identify the tier. These are the main options of the tier.
+
+##### Type
+
+Description: This is the type of currency tier, or denomination, that this file represents. There's two viable options for this configuration, which are major and minor. The major type should be used to represent tiers that have a value that is a whole number such as 1, 5, 10, etc. Minor tiers should be used to represent tiers that have a value that is decimal-based such as .5, .01, .25, etc.
+
+Default: Major
+
+##### Single
+
+Description: This is used to specify the singular form of your tier's name.
+
+Default: One
+
+##### Plural
+
+Description: This is used to specify the plural form of your tier's name.
+
+Default: Ones
 
 #### Options
+
+##### Weight
+
+Description: This is the weight of the tier. Major weights are 1 based while minor weights are .01 based. This means that a Minor Tier with the weight of 1 is actually equivalent to 0.01 while a Major Tier with the same weight is equivalent to 1.
+
+Default: 1
+
+##### Material
+
+Description: This is the name of the item that represents this currency tier. The value of this configuration should align with your [items.yml](https://github.com/TheNewEconomy/TNE-Bukkit/blob/master/TNE/src/net/tnemc/resources/items.yml) file in TheNewEconomy directory.
+
+Note: Item Only
+
+Default: PAPER
+
+##### Damage
+
+Description: This is the damage value of the item that is used to represent the currency tier. This is a legacy Minecraft value and should be ignored in versions above 1.8.
+
+Note: Item Only
+
+Note: Optional
+
+Default: 0
+
+##### Name
+
+![One Tier Item](https://i.imgur.com/xYfNsTX.png)
+
+Description: This is the name that is shown on the item that represents the currency tier. This is displayed in the image above outlined in red.
+
+Note: Item Only
+
+Note: Optional
+
+Default: "One"
+
+##### Lore
+
+![One Tier Item](https://i.imgur.com/xYfNsTX.png)
+
+Description: This is the lore string that is shown on the item that represents the currency tier when hovered over. This value is not able to be added onto items by players, which makes crafting your currency by normal means impossible. This is displayed in the image above outlined in blue.
+
+Note: Item Only
+
+Note: Optional
+
+Default: "Server Currency"
+
+##### ModelData
+
+Description: This is the model data for the material item. This is used for custom resource pack items and should align with their model data value. A deeper explanation of model data may be found [here](https://www.youtube.com/watch?time_continue=6&v=tvL9Z0blPC8).
+
+Default: 0
+
+##### Enchantments
+
+Description: This allows you to add enchantments to currency tier items. The format is - "enchantment name". Remember that each enchantment entry should be on a new line. For a list of valid values please check [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html).
+
+Default: - "example_enchantment"
+
+##### Flags
+
+Description: This allows you to add item flags to currency tier items. These allow you to add various settings to the item such as hide enchantments. The format is - "flag name". Remember that each flag entry should be on a new line. For a list of valid values please check [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
+
+Default: - "example flag"
+
+
+###### Crafting
+TNE provides configurations to add custom crafting recipes for your currency items. This configuration section covers all options relating to this custom crafting system for the currency tier. This section is only relevant if your currency type is "item." The image below is the result of the default crafting configurations and will be referenced below.
+
+![crafting one](https://i.imgur.com/tK8fDep.png)
+
+####### Enabled
+
+Description: This sets whether or not the currency tier item may be crafted.
+
+Default: false
+
+####### Shapeless
+
+Description This sets whether the recipe is shapeless, or shaped. A shapeless recipe just requires the correct amount of materials. While a shaped recipe requires that the materials be in a specific order in the crafting matrix. An example of a shaped recipe is minecart rails.
+
+Default: false
+
+####### Amount
+
+Description: This is the amount of currency items the recipe will return. If this is set to 5 then the player will get 5 currency items for every time they craft the recipe.
+
+Default: 1
+
+####### Materials
+
+Description: These are the materials that each character in the Recipe configuration represent. The format is Character:Material Name. If you wish to use other currency items in your crafting recipe the format is Character:CURRENCY:World Name:Currency Identifier:Tier Singular Name. If you wish to use other currency items, you'll have to set Shapeless to false and be on Minecraft 1.13 or higher.
+
+Default:
+`- "X:GOLD_NUGGET"
+ - "Y:PAPER"`
+
+####### Recipe
+
+Description: This is the crafting recipe for the currency tier item. The crafting recipe should be a maximum of 3 lines with a maximum of 3 characters in length for each line. A space character represents an empty slot if Shapeless is set to false. The characters in the recipe should match the ones set in the Crafting.Materials configuration. The following recipe is the one used for the example recipe image at the top of the Crafting section of this documentation.
+
+Default:
+`
+- " X "
+- "XYX"
+- " X "
+`
+
+![crafting one](https://i.imgur.com/tK8fDep.png)
+
+Expanded Explanation: In the default value, the X, as defined in Materials, represent Gold Nuggets, while the Y represents paper. This gives us a shaped recipe that is identical to the one in the image above.
 
 ### Additional Information
 In order to create additional tiers, you'll want to create a new YAML file in the /currencies/<currency identifier>/ directory, and copy over the contents of one.yml and modify to your likings. The recommended naming scheme is <Tier Name>.yml.
