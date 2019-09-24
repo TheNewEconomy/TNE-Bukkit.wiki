@@ -556,17 +556,21 @@ Default: 1
 Description: These are the materials that each character in the Recipe configuration represent. The format is Character:Material Name. If you wish to use other currency items in your crafting recipe the format is Character:CURRENCY:World Name:Currency Identifier:Tier Singular Name. If you wish to use other currency items, you'll have to set Shapeless to false and be on Minecraft 1.13 or higher.
 
 Default:
-`- "X:GOLD_NUGGET"`
-`- "Y:PAPER"`
+```yaml
+- "X:GOLD_NUGGET"
+- "Y:PAPER"
+```
 
 ###### Recipe
 
 Description: This is the crafting recipe for the currency tier item. The crafting recipe should be a maximum of 3 lines with a maximum of 3 characters in length for each line. A space character represents an empty slot if Shapeless is set to false. The characters in the recipe should match the ones set in the Crafting.Materials configuration. The following recipe is the one used for the example recipe image at the top of the Crafting section of this documentation.
 
 Default:
-`- " X "`
-`- "XYX"`
-`- " X "`
+```yaml
+- " X "
+- "XYX"
+- " X "
+```
 
 ![crafting one](https://i.imgur.com/tK8fDep.png)
 
