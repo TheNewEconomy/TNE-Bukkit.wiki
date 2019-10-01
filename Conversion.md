@@ -16,7 +16,6 @@ The official list of plugins supported for conversion.
 - BEconomy
 - Blings
 - BOSEconomy
-- CraftConomy
 - DevCoinSystem
 - EasyCoins
 - ECEconomy
