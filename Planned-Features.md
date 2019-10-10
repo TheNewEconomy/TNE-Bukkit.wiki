@@ -63,3 +63,4 @@ _These aren't guaranteed to be added, but are rather for a general outline of th
 - Better sign framework
 - More signs
 - Better data handling
+- Ability to sell mobs
