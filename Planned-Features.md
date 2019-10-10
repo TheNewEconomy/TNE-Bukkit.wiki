@@ -64,3 +64,9 @@ _These aren't guaranteed to be added, but are rather for a general outline of th
 - More signs
 - Better data handling
 - Ability to sell mobs
+
+## Resource Tracking Module
+- Used to track resources in circulation
+
+## Dynamic Pricing Module
+- Used to fluctuate item/blocks price based on supply & demand
