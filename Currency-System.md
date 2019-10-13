@@ -577,4 +577,4 @@ Default:
 Expanded Explanation: In the default value, the X, as defined in Materials, represent Gold Nuggets, while the Y represents paper. This gives us a shaped recipe that is identical to the one in the image above.
 
 ### Additional Information
-In order to create additional tiers, you'll want to create a new YAML file in the /currencies/<currency identifier>/ directory, and copy over the contents of one.yml and modify to your likings. The recommended naming scheme is <Tier Name>.yml.
+In order to create additional tiers, you'll want to create a new YAML file in the /currencies/\<currency identifier\>/ directory, and copy over the contents of one.yml and modify to your likings. The recommended naming scheme is <Tier Name>.yml.
