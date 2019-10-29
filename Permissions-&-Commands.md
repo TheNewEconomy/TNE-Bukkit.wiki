@@ -12,6 +12,24 @@ Commands and permissions provided by the core TNE plugin.
 | tne.bypass.world | Used to bypass any world changing costs that may be configured. | nobody |
 | tne.general.mob | Allows receiving rewards for killing mobs. | everyone |
 
+### Currency Permissions
+_TNE allows restricting permissions to /money commands based on the currency. The follow permissions nodes outline this functionality._
+
+| Node                | Description                                                                           | Default       |
+|---------------------|---------------------------------------------------------------------------------------|---------------|
+| tne.money.give.* | Grants access to /money give for all currencies. | OP |
+| tne.money.set.* | Grants access to /money set for all currencies. | OP |
+| tne.money.take.* | Grants access to /money take for all currencies. | OP |
+| tne.money.convert.* | Grants access to /money convert for all currencies. | EVERYONE |
+| tne.money.note.* | Grants access to /money note for all currencies. | EVERYONE |
+| tne.money.pay.* | Grants access to /money pay for all currencies. | EVERYONE |
+| tne.money.give.\<currency name without brackets\> | Grants access to /money give for the specific currency. | OP |
+| tne.money.set.\<currency name without brackets\> | Grants access to /money set for the specific currency. | OP |
+| tne.money.take.\<currency name without brackets\> | Grants access to /money take for the specific currency. | OP |
+| tne.money.convert.\<currency name without brackets\> | Grants access to /money convert for the specific currency. | EVERYONE |
+| tne.money.note.\<currency name without brackets\> | Grants access to /money note for the specific currency. | EVERYONE |
+| tne.money.pay.\<currency name without brackets\> | Grants access to /money pay for the specific currency. | EVERYONE |
+
 ### TNE Action Menu
 | Node                | Description                                                                           | Default       |
 |---------------------|---------------------------------------------------------------------------------------|---------------|
