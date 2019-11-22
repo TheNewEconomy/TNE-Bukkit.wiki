@@ -6,6 +6,9 @@ certain helper classes, such as item names, and inventory helpers.
 Modules are separate jars that provide extra features for TNE, and are located in the "modules" directory of the TNE folder.
 The module system allows features to be added without the need to update the main TNE Plugin, and allows third-party developers to easily add addition features to TNE.
 
+## Installing
+To install a module, simply put the module jar in your /plugins/TheNewEconomy/modules directory then startup your server, or type /tnem load <name>.
+
 ## Commands
 These are the base commands associated with modules.  
 
