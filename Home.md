@@ -18,7 +18,7 @@ From here, you have an incredible amount of control over your server's new econo
 every detail for each feature. Make sure to check out these pages to properly interact with your new economy:
 * [Placeholders](Placeholders)
 * [Permissions & Commands](Permissions-&-Commands)
-* [Currency System](Currenc-System)
+* [Currency System](Currency-System)
 * [Module System](Modules)
 
 Interested in helping TNE provide more default translations? Check out our Translation Guide for how to properly translate messages.yml.
