@@ -67,12 +67,10 @@ _**If you set this to true, skip to the Advanced Currency Anatomy section for ho
   This is used to specify the character to use as a symbol for your currency.
   Example: $ for United States Dollar
 
-#### Item Currency (Core. Currency.Basic.ItemCurrency)
-  This is used to specify if your currency should be categorized as an item-based currency. Please see the above Currency Categories sections for more information about the Item Category.
+#### Type (Core.Currency.Basic.Type)
+Description: This is the currency type, referred to above in the Currency Categories section. The valid values are virtual, item, and experience
 
-#### Experience Currency (Core. Currency.Basic.ExperienceCurrency)
-  This is used to specify if your currency should be categorized as an experience-based currency. Please see the above Currency Categories sections for more information about the Experience Category.
-**_Note: This configuration is ignored if ItemCurrency is set to true._**
+Default: virtual
 
 #### Items (Core.Currency.Basic.Items)
   This section holds items, and their values if ItemCurrency is set to true. The format is Minecraft Material Name: Value.
