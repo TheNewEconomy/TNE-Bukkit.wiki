@@ -17,18 +17,22 @@ These types are:
 boxes full of enchanted items, written books, and potions.
 
 ### Usage
- To create an item sign, you simply type [item] on the top line of a sign, and follow the instructions shown in the chat, 
-and the in-game UIs.
+ To create an item sign, you simply type `[item]` on the top line of a sign, and follow the instructions shown in the chat, and the in-game UIs.
 
-For an admin sign the format is:    
+For an admin sign the format is:  
+```
 [item]      
 admin
- 
+```
+
 ### Basic Information
 
-Permission Node to Create: tne.sign.item.create
+Permission Node to Create: `tne.sign.item.create`
 
-Permission Node to Use: tne.sign.item.use
+Permission Node to Use: `tne.sign.item.use`
 
-Additional Permission Nodes: If you wish to limit what items players may sign, simply only provide the nodes for the items
-you would like to sell from the items.yml file, otherwise give them tne.item.sign to allow buying/selling of all items.
+Additional Permission Nodes: If you wish to limit what items players may sign, simply only provide the nodes for the items you would like to sell from the items.yml file, otherwise give them `tne.item.sign` to allow buying/selling of all items.
+
+## Configuration
+
+The config file at `plugins/TheNewEconomy/signs.yml` allows you to change the maximum number of signs that one player may own.
