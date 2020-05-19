@@ -2,7 +2,7 @@
   This tutorial assumes that you have knowledge of Maven, and how to properly use it.
 
 ## Prerequisites
-  Before compiling, please remember to [properly configure your GitHub settings for the GitHub package registry](https://help.github.com/en/github/managing-packages-with-github-packages/configuring-apache-maven-for-use-with-github-packages). Also, in order to compile you must minimally have these two servers configured in your settings.yml file:
+  Before compiling, please remember to [properly configure your GitHub settings for the GitHub package registry](https://help.github.com/en/github/managing-packages-with-github-packages/configuring-apache-maven-for-use-with-github-packages). Also, in order to compile you must minimally have these two servers configured in your settings.xml file:
 ```xml
 <settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
