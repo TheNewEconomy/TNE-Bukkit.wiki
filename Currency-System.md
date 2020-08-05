@@ -461,7 +461,7 @@ Default: Ones
 
 ##### Weight
 
-Description: This is the weight of the tier. Major weights are 1 based while minor weights are .01 based. This means that a Minor Tier with the weight of 1 is actually equivalent to 0.01 while a Major Tier with the same weight is equivalent to 1.
+Description: This is the weight of the tier. Major weights are 1 based while minor weights are .01 based. This means that a Minor Tier with the weight of 1 is actually equivalent to 0.01 while a Major Tier with the same weight is equivalent to 1. Full numbers only.
 
 Default: 1
 
