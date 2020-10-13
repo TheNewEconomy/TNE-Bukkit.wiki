@@ -2,8 +2,6 @@
 TNE uses a module-based system to provide extra features. Certain "extras" are provided in the TNE core to give modules 
 certain helper classes, such as item names, and inventory helpers.
 
-Random edit. Like seriously... I'm just some random guy who came across this page, realized I could edit it, and did. Just adding this text because I can. Should probably fix ...
-
 ## About
 Modules are separate jars that provide extra features for TNE, and are located in the "modules" directory of the TNE folder.
 The module system allows features to be added without the need to update the main TNE Plugin, and allows third-party developers to easily add addition features to TNE.
