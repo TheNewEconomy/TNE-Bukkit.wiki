@@ -177,7 +177,7 @@ You'll also notice a directory, outlined in blue, called "USD." This is where al
 The first thing you may notice is that USD has two tiers, one and penny. The file names don't have to be the same name as the tiers themselves, but it is recommended for organizational purposes.
 
 ### Creating a New Currency
-Creating a new currency is simple! You'll want to make a copy of the "USD" directory and USD.yml. After making a copy, rename the directory and the file to the name of your currency and change the YAML file for you currency to match your new currency's name.
+Creating a new currency is simple! You'll want to make a copy of the "USD" directory and USD.yml. After making a copy, rename the directory and the file to the name of your currency and change the "Identifier" value in the YAML file for your currency to match your new currency's name.
 
 ### Currency Configurations
  In this portion, we'll cover the contents of USD.yml, which contains the basic configurations of the currency.
