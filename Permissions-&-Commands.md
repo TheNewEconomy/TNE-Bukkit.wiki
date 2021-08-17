@@ -1,4 +1,4 @@
-TNE uses standard permission nodes to determine whether users may perform certain tasks and run commands.
+TNE uses standard permission nodes to determine whether users may perform certain tasks and run commands. OOp
 
 # Core
 Commands and permissions provided by the core TNE plugin.
