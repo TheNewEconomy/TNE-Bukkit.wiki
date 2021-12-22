@@ -46,10 +46,10 @@ Description - some basic information about the module
 | Loans                 | 0.1              | TBA         | creatorfromhell   | Adds the ability for players to give loans, or take loans from the server account       |
 | Lotteries             | 0.1              | TBA         | creatorfromhell   | Adds a lottery system for world, or server-wide lottery support                         |
 | Market                | 0.1              | TBA        | creatorfromhell   | Adds a global market system for players to sell & buy items from other players          |
-| Mobs                  | 0.1              | 0.1.0.0         | creatorfromhell   | Adds a mob reward system for players to earn money rewards for killing mobs             |
+| Mobs                  | 0.1              | TBA         | creatorfromhell   | Adds a mob reward system for players to earn money rewards for killing mobs             |
 | Multiplier            | 0.1              | TBA          | creatorfromhell   | Adds the ability to apply a multiplier for certain players to every transaction.        |
 | Plots                 | 0.1              | TBA         | KarateMan         | Adds in-game plots that may be bought & sold between players                            | 
 | Raffle                | 0.1              | TBA          | creatorfromhell   | Adds the ability to raffle off items.                                                   |
 | Rewards               | 0.1              | TBA         | creatorfromhell   | Grants server owners the ability to reward players for basics such as mining & crafting |
-| Signs                 | 0.1              | 0.1.1.8          | creatorfromhell   | Adds various signs that provide various features such as sign shops                     |
+| Signs                 | 0.1              | TBA         | creatorfromhell   | Adds various signs that provide various features such as sign shops                     |
 | Vaults                | 0.1              | TBA         | creatorfromhell   | Adds a storage system for players to store away their items with ease-of-mind           |  
