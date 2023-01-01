@@ -11,7 +11,7 @@ you've already downloaded TNE, and have basic knowledge of configuring Bukkit pl
 database configurations.
 
 ### Installation
-Installing TNE is very simple, all you do is drag the contents of the zip you downloaded into your plugins folder. That's it! If you'd like a video of this action there's one [here](https://youtu.be/Td_HmBBZLxg).
+Installing TNE is verey simple, all you do is drag the contents of the zip you downloaded into your plugins folder. That's it! If you'd like a video of this action there's one [here](https://youtu.be/Td_HmBBZLxg).
 
 ### Now What?
 From here, you have an incredible amount of control over your server's new economy. With TNE you're able to control almost 
